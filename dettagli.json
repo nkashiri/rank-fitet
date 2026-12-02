@@ -6821,6 +6821,22 @@
    "plies": "7",
    "materials": "2 plies of Arylate Carbon, 5 plies of wood",
    "thickness": "7.1mm"
+  },
+  "stiga-clipper": {
+   "speed": "99 / 10",
+   "control": "68 / 10",
+   "weight": "95g",
+   "plies": "7",
+   "materials": "Wood"
+  },
+  "cornilleau-aero-off-plus-soft-carbon": {
+   "weight": "75g",
+   "plies": "5"
+  },
+  "butterfly-lin-gaoyuan-alc": {
+   "weight": "87g",
+   "plies": "7",
+   "thickness": "5.7mm"
   }
  }
 }
